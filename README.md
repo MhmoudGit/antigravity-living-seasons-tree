@@ -1,5 +1,9 @@
 # Living Seasons Tree — Live Clock-Synced Theme for Antigravity
 
+[![Living Seasons Tree — 24-Hour Day Cycle Demo](assets/preview-day-cycle.webp)](https://github.com/MhmoudGit/antigravity-living-seasons-tree/releases/download/v1.0.0/living-seasons-day-cycle-1080p.mp4)
+
+> **Full 24-hour cycle demo:** Download [1080p HD MP4 (16.6 MB)](https://github.com/MhmoudGit/antigravity-living-seasons-tree/releases/download/v1.0.0/living-seasons-day-cycle-1080p.mp4) · [720p Web MP4 (2.7 MB)](https://github.com/MhmoudGit/antigravity-living-seasons-tree/releases/download/v1.0.0/living-seasons-day-cycle-720p.mp4)
+
 An **All-Day Dark Atmospheric** theme plugin for [Google Antigravity](https://antigravity.google) featuring a realistic ancient oak tree that evolves continuously with your laptop's local clock:
 
 - **Dawn (04:30 – 06:30):** Winter frost melts as rose-gold mist rises and tender spring buds unfurl.

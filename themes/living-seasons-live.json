@@ -1,0 +1,57 @@
+{
+    "id":  "living-seasons-live",
+    "label":  "Living Seasons (Live)",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#0c101b",
+                  "foreground":  "#e5edf7",
+                  "primary":  "#86ceef",
+                  "primaryForeground":  "#071826",
+                  "codeForeground":  "#bfe3f3",
+                  "sidebar":  "#080b14",
+                  "card":  "#131a2a",
+                  "homeGlow":  "#86ceef33",
+                  "border":  "#bfe1f824",
+                  "cardBorder":  "#bfe1f82e",
+                  "link":  "#9ac2ec",
+                  "success":  "#70e8b6",
+                  "warning":  "#fcd34d",
+                  "error":  "#fca5a5",
+                  "sidebarStrong":  "#0b0f1b",
+                  "cardStrong":  "#192337",
+                  "borderStrong":  "#bfe1f847",
+                  "cardBorderStrong":  "#bfe1f857"
+              },
+    "syntax":  {
+                   "comment":  "#7285a1",
+                   "punctuation":  "#8fa1bb",
+                   "property":  "#9ac4f3",
+                   "deleted":  "#fca5a5",
+                   "inserted":  "#70e8b6",
+                   "tag":  "#86ceef",
+                   "constant":  "#c7b7fd",
+                   "number":  "#fde383",
+                   "string":  "#abf1f6",
+                   "attrName":  "#bfe3f3",
+                   "builtin":  "#858bf8",
+                   "operator":  "#97b3d5",
+                   "variable":  "#e3ebf7",
+                   "attrValue":  "#abf1f6",
+                   "keyword":  "#abb3f7",
+                   "function":  "#86ceef",
+                   "className":  "#e2f1f6",
+                   "regex":  "#f9a8d4"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/live-home.svg",
+                                    "rendering":  "auto",
+                                    "opacity":  1
+                                },
+                       "chat":  {
+                                    "src":  "assets/live-chat.svg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.42
+                                }
+                   }
+}

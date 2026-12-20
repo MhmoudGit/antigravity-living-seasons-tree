@@ -1,0 +1,57 @@
+{
+  "id": "living-seasons-morning",
+  "label": "Living Seasons — Morning",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c1511",
+    "foreground": "#e5f0e9",
+    "primary": "#4ade80",
+    "primaryForeground": "#052010",
+    "codeForeground": "#86efac",
+    "sidebar": "#080f0c",
+    "card": "#121f1a",
+    "homeGlow": "#4ade8033",
+    "border": "#86efac24",
+    "cardBorder": "#86efac2e",
+    "link": "#6ee7b7",
+    "success": "#4ade80",
+    "warning": "#fbbf24",
+    "error": "#f87171",
+    "sidebarStrong": "#0b1410",
+    "cardStrong": "#182a22",
+    "borderStrong": "#86efac47",
+    "cardBorderStrong": "#86efac57"
+  },
+  "syntax": {
+    "comment": "#6c8c79",
+    "punctuation": "#8ca897",
+    "property": "#86efac",
+    "deleted": "#fca5a5",
+    "inserted": "#4ade80",
+    "tag": "#5eead4",
+    "constant": "#fde047",
+    "number": "#fcd34d",
+    "string": "#bef264",
+    "attrName": "#6ee7b7",
+    "builtin": "#38bdf8",
+    "operator": "#94b5a2",
+    "variable": "#e5f0e9",
+    "attrValue": "#bef264",
+    "keyword": "#7dd3fc",
+    "function": "#4ade80",
+    "className": "#fde68a",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/morning-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/morning-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    }
+  }
+}

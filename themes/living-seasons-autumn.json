@@ -1,0 +1,57 @@
+{
+  "id": "living-seasons-autumn",
+  "label": "Living Seasons — Autumn",
+  "mode": "dark",
+  "seeds": {
+    "background": "#16110e",
+    "foreground": "#f3e8de",
+    "primary": "#f59e0b",
+    "primaryForeground": "#1f1003",
+    "codeForeground": "#fdba74",
+    "sidebar": "#100c09",
+    "card": "#211914",
+    "homeGlow": "#f59e0b33",
+    "border": "#fdba7424",
+    "cardBorder": "#fdba742e",
+    "link": "#fbbf24",
+    "success": "#86efac",
+    "warning": "#fcd34d",
+    "error": "#fca5a5",
+    "sidebarStrong": "#140f0c",
+    "cardStrong": "#2b211a",
+    "borderStrong": "#fdba7447",
+    "cardBorderStrong": "#fdba7457"
+  },
+  "syntax": {
+    "comment": "#947a66",
+    "punctuation": "#b09680",
+    "property": "#fdba74",
+    "deleted": "#fca5a5",
+    "inserted": "#86efac",
+    "tag": "#fb923c",
+    "constant": "#fde047",
+    "number": "#fbbf24",
+    "string": "#fcd34d",
+    "attrName": "#fdba74",
+    "builtin": "#f59e0b",
+    "operator": "#c4a78e",
+    "variable": "#f3e8de",
+    "attrValue": "#fcd34d",
+    "keyword": "#fb7185",
+    "function": "#fbbf24",
+    "className": "#fed7aa",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/autumn-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/autumn-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    }
+  }
+}

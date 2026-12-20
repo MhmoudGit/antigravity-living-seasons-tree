@@ -1,0 +1,13 @@
+{
+  "name": "living-seasons-tree",
+  "displayName": "Living Seasons Tree",
+  "version": "1.0.0",
+  "description": "All-day dark atmospheric UI theme with a live clock-synced realistic animated tree that blooms full green in the morning, sheds falling autumn leaves by midday, and rests under snowy winter stars at night.",
+  "author": {
+    "name": "MhmoudGit",
+    "url": "https://github.com/MhmoudGit"
+  },
+  "homepage": "https://github.com/MhmoudGit/antigravity-living-seasons-tree",
+  "repository": "https://github.com/MhmoudGit/antigravity-living-seasons-tree",
+  "logo": "assets/logo.svg"
+}

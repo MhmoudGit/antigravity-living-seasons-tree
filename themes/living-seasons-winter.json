@@ -1,0 +1,57 @@
+{
+  "id": "living-seasons-winter",
+  "label": "Living Seasons — Winter Night",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b101b",
+    "foreground": "#e4edf8",
+    "primary": "#7dd3fc",
+    "primaryForeground": "#051929",
+    "codeForeground": "#bae6fd",
+    "sidebar": "#070b14",
+    "card": "#121a2b",
+    "homeGlow": "#7dd3fc33",
+    "border": "#bae6fd24",
+    "cardBorder": "#bae6fd2e",
+    "link": "#93c5fd",
+    "success": "#6ee7b7",
+    "warning": "#fcd34d",
+    "error": "#fca5a5",
+    "sidebarStrong": "#0a0f1c",
+    "cardStrong": "#182338",
+    "borderStrong": "#bae6fd47",
+    "cardBorderStrong": "#bae6fd57"
+  },
+  "syntax": {
+    "comment": "#6f86a3",
+    "punctuation": "#8ca2bd",
+    "property": "#93c5fd",
+    "deleted": "#fca5a5",
+    "inserted": "#6ee7b7",
+    "tag": "#7dd3fc",
+    "constant": "#c4b5fd",
+    "number": "#fde68a",
+    "string": "#a5f3fc",
+    "attrName": "#bae6fd",
+    "builtin": "#818cf8",
+    "operator": "#94b4d8",
+    "variable": "#e2ebf8",
+    "attrValue": "#a5f3fc",
+    "keyword": "#a5b4fc",
+    "function": "#7dd3fc",
+    "className": "#e0f2fe",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/winter-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/winter-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    }
+  }
+}
